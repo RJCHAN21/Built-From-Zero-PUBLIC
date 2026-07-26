@@ -8,7 +8,7 @@ Library: D:\Unity\Built-From-Zero\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst
 --dump=Function
 --float-precision=Standard
 --target-framework=NetFramework
---linker-options=PdbAltPath="Built-From-Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="Built From Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity\Built-From-Zero\Temp\Burst
 --key-folder=D:/Unity/6000.4.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -125,7 +125,7 @@ Library: D:\Unity\Built-From-Zero\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst
 --dump=Function
 --float-precision=Standard
 --target-framework=NetFramework
---linker-options=PdbAltPath="Built-From-Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="Built From Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity\Built-From-Zero\Temp\Burst
 --key-folder=D:/Unity/6000.4.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -242,7 +242,7 @@ Library: D:\Unity\Built-From-Zero\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst
 --dump=Function
 --float-precision=Standard
 --target-framework=NetFramework
---linker-options=PdbAltPath="Built-From-Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="Built From Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity\Built-From-Zero\Temp\Burst
 --key-folder=D:/Unity/6000.4.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -287,7 +287,7 @@ Library: D:\Unity\Built-From-Zero\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst
 --dump=Function
 --float-precision=Standard
 --target-framework=NetFramework
---linker-options=PdbAltPath="Built-From-Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="Built From Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity\Built-From-Zero\Temp\Burst
 --key-folder=D:/Unity/6000.4.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -334,7 +334,7 @@ Library: D:\Unity\Built-From-Zero\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst
 --float-precision=Standard
 --target-framework=NetFramework
 --float-mode=Fast
---linker-options=PdbAltPath="Built-From-Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="Built From Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity\Built-From-Zero\Temp\Burst
 --key-folder=D:/Unity/6000.4.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -355,7 +355,7 @@ Library: D:\Unity\Built-From-Zero\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst
 --float-precision=Standard
 --target-framework=NetFramework
 --float-mode=Fast
---linker-options=PdbAltPath="Built-From-Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="Built From Zero_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity\Built-From-Zero\Temp\Burst
 --key-folder=D:/Unity/6000.4.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
